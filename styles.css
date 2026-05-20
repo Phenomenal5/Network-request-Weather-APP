@@ -1,7 +1,9 @@
+/* Apply border-box sizing to every element */
 * {
   box-sizing: border-box;
 }
 
+/* Style the main page */
 body {
   margin: 0;
   min-height: 100vh;
@@ -13,6 +15,7 @@ body {
       center/cover fixed;
 }
 
+/* Center the weather panel on the page */
 .app {
   min-height: 100vh;
   display: grid;
@@ -20,6 +23,7 @@ body {
   padding: 32px 16px;
 }
 
+/* Main weather card */
 .weather-panel {
   width: min(100%, 520px);
   padding: 32px;
@@ -30,10 +34,12 @@ body {
   backdrop-filter: blur(12px);
 }
 
+/* Space below the intro area */
 .intro {
   margin-bottom: 28px;
 }
 
+/* Small heading above the title */
 .eyebrow {
   margin: 0 0 8px;
   color: #1f6f78;
@@ -55,6 +61,7 @@ h1 {
   line-height: 1.6;
 }
 
+/* Arrange the search form */
 .search-form {
   display: grid;
   gap: 10px;
@@ -69,6 +76,7 @@ label {
   gap: 10px;
 }
 
+/* Style the input box */
 input {
   width: 100%;
   min-width: 0;
@@ -85,6 +93,7 @@ input:focus {
   box-shadow: 0 0 0 4px rgba(31, 111, 120, 0.14);
 }
 
+/* Style the search button */
 button {
   border: 0;
   border-radius: 8px;
@@ -106,6 +115,7 @@ button:disabled {
   opacity: 0.7;
 }
 
+/* Loading and error message */
 .message {
   min-height: 22px;
   margin: 18px 0;
@@ -116,6 +126,7 @@ button:disabled {
   color: #b42318;
 }
 
+/* Weather result section */
 .weather-card {
   display: grid;
   gap: 22px;
@@ -123,6 +134,7 @@ button:disabled {
   border-top: 1px solid #d9e2ec;
 }
 
+/* Utility class used by JavaScript to hide sections */
 .hidden {
   display: none;
 }
@@ -139,6 +151,7 @@ button:disabled {
   text-transform: capitalize;
 }
 
+/* Main temperature area */
 .temperature-wrap {
   display: flex;
   align-items: center;
@@ -148,12 +161,13 @@ button:disabled {
 
 .weather-icon {
   display: grid;
-  width: 76px;
+  min-width: 76px;
   height: 76px;
+  padding: 0 10px;
   place-items: center;
   border-radius: 8px;
   background: #e7f6f7;
-  font-size: 2.25rem;
+  font-weight: 700;
 }
 
 .temperature-wrap p {
@@ -168,6 +182,7 @@ button:disabled {
   vertical-align: super;
 }
 
+/* Three small detail boxes */
 .weather-details {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -194,6 +209,7 @@ button:disabled {
   overflow-wrap: anywhere;
 }
 
+/* Make the layout work well on small screens */
 @media (max-width: 560px) {
   .weather-panel {
     padding: 24px;

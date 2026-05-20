@@ -1,20 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- Basic page setup -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather App</title>
+
+    <!-- Connect the HTML file to the CSS file -->
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- Main page wrapper -->
     <main class="app">
+      <!-- Weather app container -->
       <section class="weather-panel">
+        <!-- Intro text -->
         <div class="intro">
           <p class="eyebrow">Live Forecast</p>
           <h1>Weather App</h1>
           <p>Search for any city to see the current temperature, wind speed, and conditions.</p>
         </div>
 
+        <!-- Search form for the city name -->
         <form id="weather-form" class="search-form">
           <label for="city-input">City name</label>
           <div class="search-row">
@@ -30,21 +37,27 @@
           </div>
         </form>
 
+        <!-- This message changes when loading, successful, or showing an error -->
         <p id="message" class="message" role="status">Enter a city to get started.</p>
 
+        <!-- Weather information is hidden until data is fetched -->
         <section id="weather-card" class="weather-card hidden" aria-live="polite">
           <div>
             <p id="location" class="location">City, Country</p>
             <p id="description" class="description">Weather condition</p>
           </div>
+
+          <!-- Main temperature display -->
           <div class="temperature-wrap">
-            <span id="weather-icon" class="weather-icon">☀</span>
-            <p><span id="temperature">--</span><span class="unit">°C</span></p>
+            <span id="weather-icon" class="weather-icon">Sun</span>
+            <p><span id="temperature">--</span><span class="unit">C</span></p>
           </div>
+
+          <!-- Extra weather details -->
           <div class="weather-details">
             <article>
               <span>Feels like</span>
-              <strong id="feels-like">--°C</strong>
+              <strong id="feels-like">-- C</strong>
             </article>
             <article>
               <span>Wind</span>
@@ -59,6 +72,7 @@
       </section>
     </main>
 
+    <!-- Connect the HTML file to the JavaScript file -->
     <script src="script.js"></script>
   </body>
 </html>

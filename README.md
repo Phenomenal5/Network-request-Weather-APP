@@ -15,10 +15,10 @@ A simple weather application built with HTML, CSS, and JavaScript. The app lets 
 
 ```text
 weather-app/
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
+|-- index.html
+|-- styles.css
+|-- script.js
+|-- README.md
 ```
 
 ## Technologies Used
